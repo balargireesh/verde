@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Verde Beauty Lounge – hair salon in The Flatiron, Abbotsford BC. Cuts, colour and hair extensions. Book online.">
+<title>Old vs New Website – Verde Beauty Lounge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="old">
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">verde <span>beauty lounge</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="document.body.classList.toggle('menu-open');this.setAttribute('aria-expanded',document.body.classList.contains('menu-open'))"><span></span><span></span></button>
+    <nav class="menu" aria-label="Main" onclick="if(event.target.closest('a'))document.body.classList.remove('menu-open')">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#visit">Visit</a>
+      <a href="old-website.html">Old vs New</a>
+      <a class="btn btn-small" href="https://squareup.com/appointments/book/a1m9ujmim55adf/L9FBXC94B0BWX/start" target="_blank" rel="noopener">Book Now</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Before &amp; After</p>
+      <h1>Old website vs. new website</h1>
+      <p class="lede">The current site at verdebeautylounge.com, captured in December 2026, next to the new one-page design.</p>
+    </div>
+  </section>
+
+  <section class="section compare">
+    <div class="wrap">
+      <h2 class="compare-title">The old website</h2>
+      <p class="muted center">Three separate pages: Home, About and Contact.</p>
+      <div class="shots">
+        <figure>
+          <div class="browser"><span></span><span></span><span></span><em>verdebeautylounge.com</em></div>
+          <img src="assets/old-site/home.jpg" alt="Old website home page: a full-screen leaf photo with the salon name and a Book an Appointment button">
+          <figcaption><strong>Home</strong> A full-screen photo and one button. No services, hours, location or reviews.</figcaption>
+        </figure>
+        <figure>
+          <div class="browser"><span></span><span></span><span></span><em>verdebeautylounge.com/about</em></div>
+          <img src="assets/old-site/about.jpg" alt="Old website about page with one short paragraph">
+          <figcaption><strong>About</strong> One short paragraph, with dark text on dark green that is hard to read.</figcaption>
+        </figure>
+        <figure>
+          <div class="browser"><span></span><span></span><span></span><em>verdebeautylounge.com/contact</em></div>
+          <img src="assets/old-site/contact.jpg" alt="Old website contact page with phone, hours and address boxes">
+          <figcaption><strong>Contact</strong> Phone, hours and address are on their own page, with no map and no directions link.</figcaption>
+        </figure>
+      </div>
+      <p class="center"><a class="btn btn-ghost" href="https://www.verdebeautylounge.com/" target="_blank" rel="noopener">Open the live old site ↗</a></p>
+    </div>
+  </section>
+
+  <section class="section compare-table-wrap">
+    <div class="wrap">
+      <h2 class="compare-title">What changes</h2>
+      <div class="table-scroll">
+      <table class="compare-table">
+        <thead><tr><th></th><th>Old website</th><th>New website</th></tr></thead>
+        <tbody>
+          <tr><td>Structure</td><td class="bad">3 pages, info spread out</td><td class="good">1 page with everything, plus jump links</td></tr>
+          <tr><td>Browser tab title</td><td class="bad">"Home | My Site"</td><td class="good">"Verde Beauty Lounge – Hair Salon in Abbotsford, BC"</td></tr>
+          <tr><td>Services</td><td class="bad">Not listed</td><td class="good">Cuts, colour, extensions and consultations</td></tr>
+          <tr><td>Reviews</td><td class="bad">Not shown</td><td class="good">4.8★ rating and review quotes</td></tr>
+          <tr><td>Map &amp; directions</td><td class="bad">Address text only</td><td class="good">Embedded Google Map and a directions button</td></tr>
+          <tr><td>Hours</td><td class="bad">Closed days missing</td><td class="good">Full week shown, closed days marked</td></tr>
+          <tr><td>Phone &amp; email</td><td class="bad">Plain text</td><td class="good">Tap to call or email on mobile</td></tr>
+          <tr><td>Booking</td><td class="meh">One button on the home page</td><td class="good">Book button in the menu and every section</td></tr>
+          <tr><td>Readability</td><td class="bad">Dark text on dark green</td><td class="good">High-contrast type on cream and green</td></tr>
+          <tr><td>Platform</td><td class="meh">Wix site builder</td><td class="good">WordPress, which the salon owns and can edit</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="center"><a class="btn" href="index.html">View the new website →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html">verde <span>beauty lounge</span></a>
+      <p>#220 – 2539 Montrose Ave, Abbotsford, BC V2S 3T4</p>
+    </div>
+    <div class="foot-links">
+      <a href="tel:+16045569431">604-556-9431</a>
+      <a href="mailto:hello@verdebeautylounge.com">hello@verdebeautylounge.com</a>
+      <a href="https://squareup.com/appointments/book/a1m9ujmim55adf/L9FBXC94B0BWX/start" target="_blank" rel="noopener">Book Online</a>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 Verde Beauty Lounge · Abbotsford, BC</div>
+</footer>
+
+</body>
+</html>
